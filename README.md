@@ -11,7 +11,7 @@ Apresentação
 
 <p>Desenvolvimento de Software · Java · Python · JavaScript</p>
 
-<a href="https://leandrorannieri.github.io/leandrorannieri-/"><img src="https://img.shields.io/badge/Portf%C3%B3lio_Interativo-Tela_Cheia-1E66A8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfólio Interativo"></a>
+<a href="https://leandrorannieri.github.io/leandrorannieri/"><img src="https://img.shields.io/badge/Portf%C3%B3lio_Interativo-Tela_Cheia-1E66A8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfólio Interativo"></a>
 <a href="https://github.com/leandrorannieri"><img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 <a href="https://www.linkedin.com/in/leandro-rannieri-mendes-carvalho-4a8b9a174/"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=58A6FF" alt="LinkedIn"></a>
 <a href="https://www.instagram.com/Rannyery29/"><img src="https://img.shields.io/badge/Instagram-0D1117?style=for-the-badge&logo=instagram&logoColor=E5A5D5" alt="Instagram"></a>
